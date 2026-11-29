@@ -1,25 +1,38 @@
+
 <div align="center">
 
-<img src="assets/01-cover.svg" width="100%" alt="Hemant Raj — illustrated developer studio cover"/>
+<img src="assets/01-cover.svg" width="100%" alt="Creative profile cover"/>
 
-<img src="assets/02-work-and-project.svg" width="100%" alt="Software engineering experience and personal projects"/>
+<img src="assets/02-work-and-project.svg" width="100%" alt="Engineering and personal projects"/>
 
-<img src="assets/03-toolkit.svg" width="100%" alt="Technology stack and tools"/>
+<img src="assets/03-toolkit.svg" width="100%" alt="Technology toolkit"/>
 
-<img src="assets/04-ai-lab.svg" width="100%" alt="RAG, LLM and multi-agent systems architecture"/>
+<img src="assets/04-ai-lab.svg" width="100%" alt="AI engineering lab"/>
 
-<img src="assets/05-github-telemetry.svg" width="100%" alt="GitHub activity section"/>
+<img src="assets/05-github-telemetry.svg" width="100%" alt="GitHub contribution visuals"/>
 
-<img src="https://komarev.com/ghpvc/?username=hemantraj19&style=flat&color=D7AA54&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api?username=hemantraj19&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=1F352C&title_color=D7AA54&text_color=F3EBDD&icon_color=E29A71" width="49%" alt="GitHub statistics"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemantraj19&layout=compact&langs_count=8&hide_border=true&bg_color=1F352C&title_color=D7AA54&text_color=F3EBDD" width="49%" alt="Top languages"/>
+---
 
-<img src="https://streak-stats.demolab.com?user=hemantraj19&hide_border=true&background=1F352C&ring=D7AA54&fire=C56D4D&currStreakLabel=D7AA54&sideLabels=F3EBDD&dates=91A18A" width="75%" alt="GitHub contribution streak"/>
+<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hemantraj19&bg_color=1F352C&color=F3EBDD&line=D7AA54&point=E29A71&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
+## Let's connect
 
-<img src="https://raw.githubusercontent.com/hemantraj19/hemantraj19/output/snake.svg" width="100%" alt="Animated contribution snake"/>
+<a href="https://github.com/hemantraj19">
+  <img src="https://img.shields.io/badge/GitHub-Explore_my_work-1F352C?style=for-the-badge&logo=github&logoColor=F3EBDD" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-1F352C?style=for-the-badge&logo=linkedin&logoColor=F3EBDD" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:YOUR-EMAIL">
+  <img src="https://img.shields.io/badge/Email-Say_hello-1F352C?style=for-the-badge&logo=gmail&logoColor=F3EBDD" alt="Email"/>
+</a>
 
-<img src="assets/06-connect.svg" width="100%" alt="Contact links and social profiles"/>
+<br/><br/>
+
+<img src="assets/06-connect.svg" width="100%" alt="Thanks for stopping by"/>
 
 </div>
