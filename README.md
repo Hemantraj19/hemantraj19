@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/GitHub-Explore_my_work-1F352C?style=for-the-badge&logo=github&logoColor=F3EBDD" alt="GitHub"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<a href="https://www.linkedin.com/in/hemant18/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-1F352C?style=for-the-badge&logo=linkedin&logoColor=F3EBDD" alt="LinkedIn"/>
 </a>
 &nbsp;
