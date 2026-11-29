@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<rect width="1000" height="260" rx="18" fill="#f5efe4"/>
+<rect x="1" y="1" width="998" height="258" rx="17" fill="none" stroke="#c8bba8"/>
+<rect x="22" y="22" width="5" height="216" rx="2.5" fill="#6f7e9b"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="52" y="50" font-size="12" letter-spacing="2.5" fill="#876d5d">03 / AI SYSTEMS</text>
+ <text x="52" y="91" font-size="30" font-weight="700" fill="#292d2b">Useful intelligence, ideally</text>
+ <path d="M52 106H948" stroke="#d5c8b7"/>
+ <circle cx="62" cy="120" r="3" fill="#6f7e9b"/> <text x="80" y="126" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#353832">RAG · LLM applications · embeddings · retrieval</text> <circle cx="62" cy="151" r="3" fill="#6f7e9b"/> <text x="80" y="157" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#353832">Multi-agent systems · agentic workflows</text> <circle cx="62" cy="182" r="3" fill="#6f7e9b"/> <text x="80" y="188" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#353832">Claude Code · OpenCode · tool calling</text> <circle cx="62" cy="213" r="3" fill="#6f7e9b"/> <text x="80" y="219" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#353832">The goal: fewer repetitive tasks, not more dashboards</text>
+</g></svg>
