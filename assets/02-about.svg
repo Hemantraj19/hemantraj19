@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
-<rect width="1000" height="230" rx="18" fill="#FBF9F4" stroke="#D8D1C4" stroke-width="1.5"/>
-<rect x="0" y="0" width="12" height="230" rx="6" fill="#68745A"/>
-<text x="48" y="48" font-family="Courier New,monospace" font-size="12" letter-spacing="2.2" fill="#68745A">01 / A LITTLE CONTEXT</text>
-<text x="48" y="91" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#242820">Engineer by trade. Curious by default.</text>
-<path d="M48 105 H950" stroke="#D8D1C4"/>
-<circle cx="57" cy="119" r="4" fill="#68745A"/><text x="76" y="124" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#242820">Java and Spring Boot at HSBC</text><circle cx="57" cy="153" r="4" fill="#68745A"/><text x="76" y="158" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#242820">Private blockchain, cloud infrastructure, and APIs</text><circle cx="57" cy="187" r="4" fill="#68745A"/><text x="76" y="192" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#242820">Building systems that survive contact with production</text>
-<text x="76" y="205" font-family="Courier New,monospace" font-size="12" fill="#6E7166">CURRENTLY: making the boring parts less boring</text>
-</svg>

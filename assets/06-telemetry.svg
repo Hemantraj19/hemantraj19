@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
-<rect width="1000" height="190" rx="18" fill="#FBF9F4" stroke="#D8D1C4" stroke-width="1.5"/>
-<rect x="0" y="0" width="12" height="190" rx="6" fill="#667D8C"/>
-<text x="48" y="48" font-family="Courier New,monospace" font-size="12" letter-spacing="2.2" fill="#667D8C">05 / TELEMETRY</text>
-<text x="48" y="91" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#242820">A few numbers from the GitHub habitat</text>
-<path d="M48 105 H950" stroke="#D8D1C4"/>
-<circle cx="57" cy="119" r="4" fill="#667D8C"/><text x="76" y="124" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#242820">Public activity, language mix, and contribution streak</text><circle cx="57" cy="153" r="4" fill="#667D8C"/><text x="76" y="158" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#242820">Live cards are rendered by GitHub stats services</text>
-<text x="76" y="165" font-family="Courier New,monospace" font-size="12" fill="#6E7166">Numbers are a snapshot, not a personality test.</text>
-</svg>
