@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+<defs>
+ <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="3" r=".75" fill="#F3EBDD" opacity=".12"/><circle cx="13" cy="11" r=".6" fill="#F3EBDD" opacity=".08"/>
+ </pattern>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#F3EBDD" stroke-width=".7" opacity=".09"/>
+ </pattern>
+ 
+</defs><rect width="1000" height="280" rx="22" fill="#1F352C"/>
+<rect x="18" y="18" width="964" height="236" rx="20" fill="#1F352C"/><rect x="18" y="18" width="964" height="236" rx="20" fill="url(#dots)"/>
+<path d="M54 56H946" stroke="#557060"/>
+<text x="54" y="45" font-family="Courier New,monospace" font-size="11" letter-spacing="2" fill="#D7AA54">05 / OPEN CHANNELS</text>
+<text x="54" y="112" font-family="Georgia,'Times New Roman',serif" font-size="38" fill="#FFF9ED">Have a good problem? Let's talk.</text>
+<text x="56" y="143" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#91A18A">Thoughtful engineering, useful AI, and people who build.</text>
+<a xlink:href="https://github.com/hemantraj19" target="_blank">
+ <rect x="54" y="169" width="200" height="54" rx="10" fill="#F3EBDD"/>
+ <circle cx="82" cy="196" r="15" fill="#1F352C"/><path d="M75 196C75 186 89 183 94 191C97 197 94 206 84 207L82 213L78 207C74 204 73 200 75 196Z" fill="#FFF9ED"/>
+ <text x="109" y="192" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#1F352C">GITHUB</text>
+ <text x="109" y="209" font-family="Courier New,monospace" font-size="10" fill="#6C756B">hemantraj19</text>
+</a>
+<a xlink:href="https://www.linkedin.com/in/hemant18/" target="_blank">
+ <rect x="267" y="169" width="200" height="54" rx="10" fill="#F3EBDD"/>
+ <circle cx="295" cy="196" r="15" fill="#6D8992"/><text x="295" y="201" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#FFFDF7">in</text>
+ <text x="322" y="192" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#1F352C">LINKEDIN</text>
+ <text x="322" y="209" font-family="Courier New,monospace" font-size="10" fill="#6C756B">/in/hemant18</text>
+</a>
+<a xlink:href="mailto:rajhemant760@gmail.com">
+ <rect x="480" y="169" width="200" height="54" rx="10" fill="#F3EBDD"/>
+ <circle cx="508" cy="196" r="15" fill="#C56D4D"/><path d="M498 190H518V203H498Z M498 190L508 198L518 190" fill="none" stroke="#FFFDF7" stroke-width="1.5"/>
+ <text x="535" y="192" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#1F352C">EMAIL</text>
+ <text x="535" y="209" font-family="Courier New,monospace" font-size="10" fill="#6C756B">say hello</text>
+</a>
+<a xlink:href="https://instagram.com/__hemant19__" target="_blank">
+ <rect x="693" y="169" width="253" height="54" rx="10" fill="#F3EBDD"/>
+ <circle cx="721" cy="196" r="15" fill="#C56D4D"/><rect x="713" y="188" width="16" height="16" rx="4" fill="none" stroke="#FFFDF7" stroke-width="1.5"/>
+ <circle cx="721" cy="196" r="4" fill="none" stroke="#FFFDF7" stroke-width="1.5"/><circle cx="727" cy="190" r="1.3" fill="#FFFDF7"/>
+ <text x="748" y="192" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#1F352C">INSTAGRAM</text>
+ <text x="748" y="209" font-family="Courier New,monospace" font-size="10" fill="#6C756B">@__hemant19__</text>
+</a>
+<a xlink:href="https://discordapp.com/users/mechx5396/" target="_blank"><text x="946" y="242" text-anchor="end" font-family="Courier New,monospace" font-size="9" fill="#91A18A">DISCORD: mechx5396 · KEEP BUILDING THINGS</text></a>
+</svg>

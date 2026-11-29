@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="540" viewBox="0 0 1000 540" role="img">
+<defs>
+ <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="3" r=".75" fill="#F3EBDD" opacity=".12"/><circle cx="13" cy="11" r=".6" fill="#F3EBDD" opacity=".08"/>
+ </pattern>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#F3EBDD" stroke-width=".7" opacity=".09"/>
+ </pattern>
+ 
+<linearGradient id="forestWash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1F352C"/><stop offset=".6" stop-color="#2B4639"/><stop offset="1" stop-color="#172820"/></linearGradient>
+<linearGradient id="sunWash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D7AA54"/><stop offset="1" stop-color="#C56D4D"/></linearGradient>
+<clipPath id="coverClip"><rect x="24" y="24" width="952" height="492" rx="18"/></clipPath>
+
+</defs><rect width="1000" height="540" rx="22" fill="#1F352C"/>
+<rect x="24" y="24" width="952" height="492" rx="18" fill="url(#forestWash)" stroke="#607868" stroke-width="1.3"/>
+<g clip-path="url(#coverClip)">
+ <rect x="24" y="24" width="952" height="492" fill="url(#dots)"/><rect x="24" y="24" width="952" height="492" fill="url(#grid)" opacity=".55"/>
+ <path d="M50 89V53H86 M914 53H950V89 M50 451V487H86 M914 487H950V451" fill="none" stroke="#D7AA54" stroke-width="1.4" opacity=".8"/>
+ <text x="62" y="72" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3" fill="#91A18A">INDEPENDENT ENGINEERING FIELD NOTES</text>
+ <text x="936" y="72" text-anchor="end" font-family="Courier New,monospace" font-size="12" fill="#E8DDCA">VOL. 01 / 2026</text>
+ <text x="62" y="156" font-family="Georgia,'Times New Roman',serif" font-size="66" font-weight="bold" fill="#FFF9ED">Hemant</text>
+ <text x="62" y="222" font-family="Georgia,'Times New Roman',serif" font-size="66" font-style="italic" fill="#D7AA54">Raj.</text>
+ <text x="66" y="260" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1.2" fill="#E8DDCA">SOFTWARE ENGINEER · BACKEND · BLOCKCHAIN · AI</text>
+ <path d="M66 282H520" stroke="#91A18A" stroke-width="1.2" opacity=".7"/>
+ <text x="66" y="314" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#FFF9ED">I build dependable systems, explore agentic AI,</text>
+ <text x="66" y="340" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#FFF9ED">and occasionally negotiate with a stubborn compiler.</text>
+ <g font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold">
+  <rect x="66" y="365" width="126" height="29" rx="14" fill="#C56D4D"/><text x="129" y="384" text-anchor="middle" fill="#FFF9ED">JAVA / SPRING</text>
+  <rect x="202" y="365" width="120" height="29" rx="14" fill="#91A18A"/><text x="262" y="384" text-anchor="middle" fill="#1F352C">CLOUD / DEVOPS</text>
+  <rect x="332" y="365" width="112" height="29" rx="14" fill="#D7AA54"/><text x="388" y="384" text-anchor="middle" fill="#1F352C">AI SYSTEMS</text>
+ </g>
+ <!-- large painted sun behind the illustrated workstation -->
+ <circle cx="755" cy="205" r="157" fill="url(#sunWash)"/>
+ <circle cx="755" cy="205" r="133" fill="none" stroke="#FFF9ED" stroke-width="1.3" stroke-dasharray="3 9" opacity=".55"/>
+ <path d="M629 211C665 162 700 155 745 185S824 220 877 176" fill="none" stroke="#1F352C" stroke-width="2.2" opacity=".6"/>
+ <!-- desktop monitor -->
+ <rect x="662" y="111" width="236" height="153" rx="12" fill="#1F352C" stroke="#FFF9ED" stroke-width="3"/>
+ <rect x="673" y="122" width="214" height="128" rx="5" fill="#17251F"/>
+ <rect x="673" y="122" width="214" height="21" rx="5" fill="#DCCFB8"/>
+ <circle cx="687" cy="132" r="3" fill="#C56D4D"/><circle cx="698" cy="132" r="3" fill="#D7AA54"/><circle cx="709" cy="132" r="3" fill="#91A18A"/>
+ <text x="722" y="136" font-family="Courier New,monospace" font-size="8" fill="#1F352C">workspace / main.java</text>
+ <g font-family="Courier New,monospace" font-size="10">
+  <text x="688" y="163" fill="#D7AA54">public class Builder {</text>
+  <text x="699" y="181" fill="#A7BEC0">shipUsefulThings();</text>
+  <text x="699" y="199" fill="#E29A71">debugTheUnexpected();</text>
+  <text x="688" y="217" fill="#D7AA54">}</text>
+  <text x="688" y="237" fill="#91A18A" opacity=".8">// still compiling...</text>
+ </g>
+ <path d="M759 264V285 M735 286H783" stroke="#FFF9ED" stroke-width="7" stroke-linecap="round"/>
+ <path d="M724 288H794L806 299H712Z" fill="#E8DDCA"/>
+ <!-- plant -->
+ <path d="M897 286L933 286L927 332H903Z" fill="#C56D4D"/>
+ <path d="M915 286C906 260 891 253 884 237C903 236 916 251 917 273C918 250 934 236 946 235C942 259 931 273 918 286" fill="#91A18A"/>
+ <path d="M916 283C911 256 916 237 923 222" fill="none" stroke="#1F352C" stroke-width="2"/>
+ <!-- desk, notebook and mug -->
+ <path d="M604 336H941" stroke="#FFF9ED" stroke-width="5" stroke-linecap="round"/>
+ <path d="M655 339L644 410H661L673 340 M884 339L897 410H914L901 339" fill="#E8DDCA"/>
+ <rect x="700" y="345" width="110" height="13" rx="3" fill="#6D8992"/>
+ <path d="M706 345L716 335H804L810 345" fill="#E8DDCA"/>
+ <rect x="828" y="308" width="35" height="29" rx="5" fill="#FFF9ED"/>
+ <path d="M863 314C881 310 880 333 863 330" fill="none" stroke="#FFF9ED" stroke-width="4"/>
+ <path d="M840 301C834 292 849 290 843 280 M852 301C846 291 861 287 855 278" fill="none" stroke="#E8DDCA" stroke-width="1.6" opacity=".8"/>
+ <rect x="610" y="428" width="322" height="53" rx="8" fill="#F3EBDD" transform="rotate(-2 610 428)"/>
+ <text x="629" y="450" font-family="Courier New,monospace" font-size="11" fill="#6C756B">CURRENTLY: MAKING SOFTWARE LESS</text>
+ <text x="629" y="467" font-family="Courier New,monospace" font-size="11" font-weight="bold" fill="#1F352C">MANUAL, ONE WORKFLOW AT A TIME.</text>
+ <!-- terminal console for rotating typewriter joke -->
+ <rect x="66" y="414" width="500" height="70" rx="9" fill="#14241C" stroke="#58705F"/>
+ <circle cx="84" cy="432" r="3" fill="#C56D4D"/><circle cx="96" cy="432" r="3" fill="#D7AA54"/><circle cx="108" cy="432" r="3" fill="#91A18A"/>
+ <text x="124" y="436" font-family="Courier New,monospace" font-size="10" fill="#91A18A">DEV CONSOLE / LIVE COMMENTARY</text>
+ <path d="M82 445H548" stroke="#405848" stroke-width="1"/>
+
+ <clipPath id="jokeClip0" clipPathUnits="userSpaceOnUse">
+  <rect x="82" y="450" width="0" height="24"><animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;312.6;312.6;0;0" keyTimes="0;0.05312;0.15;0.20312;1"/></rect>
+ </clipPath>
+ <text x="82" y="469" clip-path="url(#jokeClip0)" font-family="Courier New,monospace" font-size="13.5" fill="#FFF9ED">The code works. Please don&#x27;t ask why.</text>
+ <rect x="82" y="456" width="2.2" height="16" rx="1" fill="#D7AA54">
+  <animate attributeName="width" dur="32s" repeatCount="indefinite" values="2.2;0;0" keyTimes="0;0.20312;1"/>
+  <animate attributeName="x" dur="32s" repeatCount="indefinite" values="82;394.6;394.6;82;82" keyTimes="0;0.05312;0.15;0.20312;1"/>
+  <animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/>
+ </rect>
+
+ <clipPath id="jokeClip1" clipPathUnits="userSpaceOnUse">
+  <rect x="82" y="450" width="0" height="24"><animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;0;354.9;354.9;0;0;0" keyTimes="0;0.25;0.30312;0.4;0.45312;0.5;1"/></rect>
+ </clipPath>
+ <text x="82" y="469" clip-path="url(#jokeClip1)" font-family="Courier New,monospace" font-size="13.5" fill="#FFF9ED">AI wrote it. I inherited the consequences.</text>
+ <rect x="82" y="456" width="2.2" height="16" rx="1" fill="#D7AA54">
+  <animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;2.2;0;0" keyTimes="0;0.25000;0.45312;1"/>
+  <animate attributeName="x" dur="32s" repeatCount="indefinite" values="82;82;436.9;436.9;82;82;82" keyTimes="0;0.25;0.30312;0.4;0.45312;0.5;1"/>
+  <animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/>
+ </rect>
+
+ <clipPath id="jokeClip2" clipPathUnits="userSpaceOnUse">
+  <rect x="82" y="450" width="0" height="24"><animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;0;380.2;380.2;0;0;0" keyTimes="0;0.5;0.55312;0.65;0.70312;0.75;1"/></rect>
+ </clipPath>
+ <text x="82" y="469" clip-path="url(#jokeClip2)" font-family="Courier New,monospace" font-size="13.5" fill="#FFF9ED">Multi-agent systems: stand-up, but expensive.</text>
+ <rect x="82" y="456" width="2.2" height="16" rx="1" fill="#D7AA54">
+  <animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;2.2;0;0" keyTimes="0;0.50000;0.70312;1"/>
+  <animate attributeName="x" dur="32s" repeatCount="indefinite" values="82;82;462.2;462.2;82;82;82" keyTimes="0;0.5;0.55312;0.65;0.70312;0.75;1"/>
+  <animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/>
+ </rect>
+
+ <clipPath id="jokeClip3" clipPathUnits="userSpaceOnUse">
+  <rect x="82" y="450" width="0" height="24"><animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;0;354.9;354.9;0;0;0" keyTimes="0;0.75;0.80312;0.9;0.95312;1"/></rect>
+ </clipPath>
+ <text x="82" y="469" clip-path="url(#jokeClip3)" font-family="Courier New,monospace" font-size="13.5" fill="#FFF9ED">RAG: now the hallucination has references.</text>
+ <rect x="82" y="456" width="2.2" height="16" rx="1" fill="#D7AA54">
+  <animate attributeName="width" dur="32s" repeatCount="indefinite" values="0;2.2;0;0" keyTimes="0;0.75000;0.95312;1"/>
+  <animate attributeName="x" dur="32s" repeatCount="indefinite" values="82;82;436.9;436.9;82;82;82" keyTimes="0;0.75;0.80312;0.9;0.95312;1"/>
+  <animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/>
+ </rect>
+
+<text x="62" y="504" font-family="Courier New,monospace" font-size="10" fill="#91A18A">JAVA / CLOUD / BLOCKCHAIN / AGENTIC AI</text>
+<text x="936" y="504" text-anchor="end" font-family="Courier New,monospace" font-size="10" fill="#91A18A">SCROLL FOR THE FIELD NOTES ↓</text>
+</g>
+</svg>

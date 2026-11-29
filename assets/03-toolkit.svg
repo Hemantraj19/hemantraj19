@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="440" viewBox="0 0 1000 440" role="img">
+<defs>
+ <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="3" r=".75" fill="#F3EBDD" opacity=".12"/><circle cx="13" cy="11" r=".6" fill="#F3EBDD" opacity=".08"/>
+ </pattern>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#F3EBDD" stroke-width=".7" opacity=".09"/>
+ </pattern>
+ 
+</defs><rect width="1000" height="440" rx="22" fill="#1F352C"/>
+<rect x="18" y="18" width="964" height="404" rx="20" fill="#1F352C" stroke="#617568"/>
+<rect x="18" y="18" width="964" height="404" rx="20" fill="url(#dots)"/>
+<text x="52" y="57" font-family="Courier New,monospace" font-size="12" letter-spacing="2.3" fill="#D7AA54">02 / THE TOOLSHED</text>
+<text x="52" y="101" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#FFF9ED">A broad toolkit. A healthy respect for the manual.</text>
+<text x="52" y="128" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#91A18A">Technologies I use, build with, or keep close enough to Google.</text>
+<rect x="48" y="153" width="436" height="112" rx="12" fill="#294337" stroke="#536D5C"/>
+<rect x="500" y="153" width="452" height="112" rx="12" fill="#314A53" stroke="#68838B"/>
+<rect x="48" y="281" width="436" height="112" rx="12" fill="#4B3B2F" stroke="#8E7155"/>
+<rect x="500" y="281" width="452" height="112" rx="12" fill="#3B463B" stroke="#75856E"/>
+<g font-family="Courier New,monospace" font-size="11" letter-spacing="1.5">
+ <text x="66" y="178" fill="#D7AA54">LANGUAGES &amp; FRAMEWORKS</text>
+ <text x="518" y="178" fill="#A7BEC0">CLOUD &amp; DELIVERY</text>
+ <text x="66" y="306" fill="#E29A71">DATA &amp; DEVELOPER TOOLS</text>
+ <text x="518" y="306" fill="#91A18A">AI, VISION &amp; BLOCKCHAIN</text>
+</g><g><rect x="66" y="193" width="126" height="42" rx="9" fill="#395646"/>
+<rect x="74" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="87" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">J</text>
+<text x="110" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">Java</text></g><g><rect x="200" y="193" width="150" height="42" rx="9" fill="#395646"/>
+<rect x="208" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="221" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">SB</text>
+<text x="244" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">Spring Boot</text></g><g><rect x="358" y="193" width="108" height="42" rx="9" fill="#395646"/>
+<rect x="366" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="379" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">Py</text>
+<text x="402" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">Python</text></g><g><rect x="518" y="193" width="112" height="42" rx="9" fill="#6D8992"/>
+<rect x="526" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="539" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">G</text>
+<text x="562" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">GCP</text></g><g><rect x="638" y="193" width="112" height="42" rx="9" fill="#6D8992"/>
+<rect x="646" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="659" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">D</text>
+<text x="682" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">Docker</text></g><g><rect x="758" y="193" width="176" height="42" rx="9" fill="#6D8992"/>
+<rect x="766" y="201" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="779" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">K8</text>
+<text x="802" y="220" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">Kubernetes</text></g><g><rect x="66" y="321" width="132" height="42" rx="9" fill="#C56D4D"/>
+<rect x="74" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="87" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">PG</text>
+<text x="110" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">PostgreSQL</text></g><g><rect x="206" y="321" width="92" height="42" rx="9" fill="#C56D4D"/>
+<rect x="214" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="227" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">SQL</text>
+<text x="250" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">MySQL</text></g><g><rect x="306" y="321" width="156" height="42" rx="9" fill="#C56D4D"/>
+<rect x="314" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="327" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFFDF7">SA</text>
+<text x="350" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFFDF7">SQLAlchemy</text></g><g><rect x="518" y="321" width="120" height="42" rx="9" fill="#395646"/>
+<rect x="526" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="539" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">TF</text>
+<text x="562" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">TensorFlow</text></g><g><rect x="646" y="321" width="110" height="42" rx="9" fill="#395646"/>
+<rect x="654" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="667" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">CV</text>
+<text x="690" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">OpenCV</text></g><g><rect x="764" y="321" width="170" height="42" rx="9" fill="#395646"/>
+<rect x="772" y="329" width="26" height="26" rx="7" fill="#FFF9ED" opacity=".16"/>
+<text x="785" y="347" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="bold" fill="#FFF9ED">B</text>
+<text x="808" y="348" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" fill="#FFF9ED">Hyperledger Besu</text></g>
+<text x="66" y="251" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#E8DDCA">JavaScript · Kotlin · Android · HTML / CSS</text>
+<text x="518" y="251" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#E8DDCA">Linux · Jenkins · Git · Maven</text>
+<text x="66" y="379" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#E8DDCA">Oracle · Firebase · MySQL · Jupyter</text>
+<text x="518" y="379" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#E8DDCA">Corda · TensorFlow · OpenCV · Salesforce</text>
+</svg>
