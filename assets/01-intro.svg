@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+<rect width="1000" height="350" rx="18" fill="#F4F0E7"/>
+<rect x="20" y="20" width="960" height="310" rx="12" fill="none" stroke="#D8D1C4" stroke-width="1.5"/>
+<path d="M42 42 H958" stroke="#242820" stroke-width="2"/>
+<text x="52" y="72" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2.5" fill="#68745A">HEMANT RAJ  /  SOFTWARE ENGINEER</text>
+<g transform="translate(854 68)">
+ <circle r="40" fill="#68745A" opacity=".12"/>
+ <path d="M-23 5 C-12 -20 12 -25 25 -5 C10 16 -7 23 -23 5Z" fill="#68745A"/>
+ <path d="M-21 14 L21 -17" stroke="#F4F0E7" stroke-width="2"/>
+ <circle cx="27" cy="-25" r="4" fill="#B96849"/>
+</g>
+<text x="52" y="143" font-family="Georgia,'Times New Roman',serif" font-size="48" fill="#242820">I build useful things.</text>
+<text x="52" y="195" font-family="Georgia,'Times New Roman',serif" font-size="48" font-style="italic" fill="#B96849">Occasionally on purpose.</text>
+<text x="52" y="239" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#6E7166">Backend systems, blockchain, and AI that has to do more than sound clever.</text>
+<path d="M54 270 H946" stroke="#D8D1C4"/>
+<text x="54" y="300" font-family="Courier New,monospace" font-size="13" fill="#6E7166">CURRENT STATUS:</text>
+<text x="195" y="300" font-family="Courier New,monospace" font-size="14" fill="#242820">debugging reality</text>
+<text x="366" y="300" font-family="Courier New,monospace" font-size="13" fill="#6E7166">//</text>
+<g font-family="Courier New,monospace" font-size="15" fill="#B96849">
+<clipPath id="jokeclip0"><rect x="54" y="309" width="0" height="25">
+<animate attributeName="width" dur="24s" repeatCount="indefinite" values="0;340;340;0;0;0" keyTimes="0;0.08333;0.16667;0.20833;0.25;1"/>
+</rect></clipPath>
+<text x="54" y="327" clip-path="url(#jokeclip0)" opacity="0">The code works. Please don&#x27;t ask why.
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="1;1;0;0" keyTimes="0;0.20833;0.25;1"/>
+</text>
+<rect x="54" y="311" width="2.5" height="19" fill="#B96849" opacity="0">
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="1;1;0;0" keyTimes="0;0.20833;0.25;1"/>
+<animate attributeName="x" dur="24s" repeatCount="indefinite" values="54;394;394;54;54;54" keyTimes="0;0.08333;0.16667;0.20833;0.25;1"/>
+</rect>
+<clipPath id="jokeclip1"><rect x="54" y="309" width="0" height="25">
+<animate attributeName="width" dur="24s" repeatCount="indefinite" values="0;0;430;430;0;0;0" keyTimes="0;0.25;0.33333;0.41667;0.45833;0.5;1"/>
+</rect></clipPath>
+<text x="54" y="327" clip-path="url(#jokeclip1)" opacity="0">AI wrote it. I inherited the consequences.
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.25;0.45833;0.5;1"/>
+</text>
+<rect x="54" y="311" width="2.5" height="19" fill="#B96849" opacity="0">
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.25;0.45833;0.5;1"/>
+<animate attributeName="x" dur="24s" repeatCount="indefinite" values="54;54;484;484;54;54;54" keyTimes="0;0.25;0.33333;0.41667;0.45833;0.5;1"/>
+</rect>
+<clipPath id="jokeclip2"><rect x="54" y="309" width="0" height="25">
+<animate attributeName="width" dur="24s" repeatCount="indefinite" values="0;0;470;470;0;0;0" keyTimes="0;0.5;0.58333;0.66667;0.70833;0.75;1"/>
+</rect></clipPath>
+<text x="54" y="327" clip-path="url(#jokeclip2)" opacity="0">Multi-agent systems: stand-up, but expensive.
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.5;0.70833;0.75;1"/>
+</text>
+<rect x="54" y="311" width="2.5" height="19" fill="#B96849" opacity="0">
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.5;0.70833;0.75;1"/>
+<animate attributeName="x" dur="24s" repeatCount="indefinite" values="54;54;524;524;54;54;54" keyTimes="0;0.5;0.58333;0.66667;0.70833;0.75;1"/>
+</rect>
+<clipPath id="jokeclip3"><rect x="54" y="309" width="0" height="25">
+<animate attributeName="width" dur="24s" repeatCount="indefinite" values="0;0;430;430;0;0;0" keyTimes="0;0.75;0.83333;0.91667;0.95833;1;1"/>
+</rect></clipPath>
+<text x="54" y="327" clip-path="url(#jokeclip3)" opacity="0">RAG: now the hallucination has references.
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.75;0.95833;1;1"/>
+</text>
+<rect x="54" y="311" width="2.5" height="19" fill="#B96849" opacity="0">
+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.75;0.95833;1;1"/>
+<animate attributeName="x" dur="24s" repeatCount="indefinite" values="54;54;484;484;54;54;54" keyTimes="0;0.75;0.83333;0.91667;0.95833;1;1"/>
+</rect>
+</g></svg>
